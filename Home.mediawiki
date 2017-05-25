@@ -152,3 +152,8 @@ JavaScript:
 
 Ruby:
 * https://github.com/sreekanthgs/bip_mnemonic
+
+decentralized trustless applications
+http://blockchain.aeternity.com/Aeternity-blockchain-espaniol.pdf
+http://blockchain.aeternity.com/Aeternity区块链白皮书.pdf
+http://blockchain.aeternity.com/Æternity-whitepaper-russian.pdf
