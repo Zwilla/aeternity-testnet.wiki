@@ -1,13 +1,23 @@
+![whitepaper unofficial translation](http://aeternity.de/images-by-zwilla/whitepaper-header.jpg)
 ## Seite 1
 
 aeternity blockchainDie vertrauenswürdige, dezentralisierte und rein
-funktionierende Orakelmaschine6. Februar 2017V0.1Zackary
-Hess[Zack@aeternity.com](mailto:zack@aeternity.com)Yanislav
-Malahov[Yani@aeternity.com](mailto:yani@aeternity.com)Jack
-Pettersson[Jack@aeternity.com](mailto:jack@aeternity.com)Zusammenfassung
-\- Seit der Einführung von Ethereum im Jahr 2014 dortHat großes Interesse
-an dezentralisierten vertrauenswürdigen Anwendungen(Intelligente
-Verträge). Infolgedessen haben viele versucht zu
+funktionierende Orakelmaschine
+
+6. Februar 2017 V0.1
+***
+* Zackary Hess[Zack@aeternity.com](mailto:zack@aeternity.com)
+* Yanislav Malahov[Yani@aeternity.com](mailto:yani@aeternity.com)
+* Jack Pettersson[Jack@aeternity.com](mailto:jack@aeternity.com)
+
+* WICHTIGER HINWEIS: Dies ist eine Community Übersetzung und erhebt keinen Anspruch auf Richtigkeit
+* Das original Dokument findest du hier: [original æternity Whitepaper Version 0.01 vom 06.02.2017]()
+
+Zusammenfassung
+===============
+\- Seit der Einführung von Ethereum im Jahr 2014 dort hat großes Interesse
+an dezentralisierten vertrauenswürdigen Anwendungen (Intelligente
+Verträge / Smart Contracts). Infolgedessen haben viele versucht zu
 implementierenAnwendungen mit realen Weltdaten über eine Blockkette.
 WirGlaube, dass die Speicherung der Anwendung der Staat und
 Code-on-Kette istAus mehreren Gründen falsch.Wir präsentieren eine hoch
